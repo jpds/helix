@@ -182,7 +182,7 @@
     ">"
   ] @punctuation.bracket)
 (for_lifetimes ["<" ">"] @punctuation.bracket)
-(closure_parameters
+(closure_expression
   "|" @punctuation.bracket)
 (bracketed_type ["<" ">"] @punctuation.bracket)
 
